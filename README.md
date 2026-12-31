@@ -1,16 +1,26 @@
-1 Mercenary's Bushido, a small C game
+1 Mercenary's Bushido, a small RPG written in C
 <img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/1a5498ef-737b-455e-9172-0613e2c36d60" />
 
 How to run it
 =
 Install all the files from this repository, then open the terminal in this folder and run
-"gcc main.c -o rpg -1x11 -lasound"
+"gcc main.c -o rpg -lx11 -lasound"
+then 
+"./rpg"
 A window with the game running will open in your computer
 
-About It
+About the Game
 =
 This game was created for Hack Club’s "Make it Count" project. The premise was that I would be given access to an AI with a "tutor" function, designed to assist me in developing the project by answering my questions and tracking both my progress and the improvement of my programming skills in the areas required by the project.
 I used the Agent skill from Jane Street "socratic-tutor" (https://github.com/janestreet/agent_skills)
+
+Controls
+=
+xxx
+
+Optimization
+=
+xxx
 
 The Process
 =
@@ -33,5 +43,8 @@ Day 8
 <img width="739" height="186" alt="image" src="https://github.com/user-attachments/assets/9a505a2c-1c54-4460-98a1-b3e9fd12f5ff" />
 Day 9
 <img width="655" height="125" alt="image" src="https://github.com/user-attachments/assets/f52d7903-afb8-4065-85b5-30ad5eb3ae73" />
-Today, the day I am publishing this, is the 10th.
+
+Today, the day I am publishing this, is the 10th, the end of development and learning about programint a GUI and optimization in C.
+
+
 
