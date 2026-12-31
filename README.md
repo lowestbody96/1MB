@@ -1,4 +1,5 @@
 1 Mercenary's Bushido, a small C game
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/1a5498ef-737b-455e-9172-0613e2c36d60" />
 
 How to run it
 =
@@ -6,5 +7,31 @@ Install all the files from this repository, then open the terminal in this folde
 "gcc main.c -o rpg -1x11 -lasound"
 A window with the game running will open in your computer
 
-
+About It
 =
+This game was created for Hack Club’s "Make it Count" project. The premise was that I would be given access to an AI with a "tutor" function, designed to assist me in developing the project by answering my questions and tracking both my progress and the improvement of my programming skills in the areas required by the project.
+I used the Agent skill from Jane Street "socratic-tutor" (https://github.com/janestreet/agent_skills)
+
+The Process
+=
+One of the project requirements was to document our process on a daily basis. I began the work on December 22, 2026, the final deadline for submission is today, the 31st,the date on which I am writing this account. My daily records follow:
+Day 1
+<img width="631" height="466" alt="image" src="https://github.com/user-attachments/assets/6fc4adbd-1a41-44e7-ac81-fab0dd1cd094" />
+Day 2
+<img width="644" height="582" alt="image" src="https://github.com/user-attachments/assets/94118c21-5a58-4ea9-9e01-593cc1e6988a" />
+Day 3
+<img width="805" height="423" alt="image" src="https://github.com/user-attachments/assets/9076c066-2706-4ede-a580-ac4aafa3b25b" />
+Day 4
+<img width="816" height="427" alt="image" src="https://github.com/user-attachments/assets/6b5b33de-ea85-440b-b620-ed5821b7d110" />
+Day 5
+<img width="819" height="434" alt="image" src="https://github.com/user-attachments/assets/7082f5e4-7fb1-48c5-9736-bc52339a77dd" />
+Day 6
+<img width="731" height="79" alt="image" src="https://github.com/user-attachments/assets/74439ec7-920b-41dd-88d5-c56f7961cddc" />
+Day 7
+<img width="884" height="548" alt="image" src="https://github.com/user-attachments/assets/3f5619bc-e4e6-435a-8c78-051955099614" />
+Day 8
+<img width="739" height="186" alt="image" src="https://github.com/user-attachments/assets/9a505a2c-1c54-4460-98a1-b3e9fd12f5ff" />
+Day 9
+<img width="655" height="125" alt="image" src="https://github.com/user-attachments/assets/f52d7903-afb8-4065-85b5-30ad5eb3ae73" />
+Today, the day I am publishing this, is the 10th.
+
