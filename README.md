@@ -83,10 +83,25 @@ Day 8
 Day 9
 <img width="655" height="125" alt="image" src="https://github.com/user-attachments/assets/f52d7903-afb8-4065-85b5-30ad5eb3ae73" />
 
-Today, the day I am publishing this, is the 10th, the end of development and learning about programint a GUI and optimization in C.
+Today, the day I am publishing this, is the 10th, the end of development and learning about programing a GUI and optimization in C.
 
-Some screenshots:
+=
 
-In-game screenshots from the 28th
+The opening screen:
+<img width="517" height="537" alt="image" src="https://github.com/user-attachments/assets/e76fa37e-ffcd-4baa-a466-668d1e71002e" />
+Instruction screen:
+<img width="515" height="538" alt="image" src="https://github.com/user-attachments/assets/af528e17-63c0-4f26-99bb-86b3920c7ebe" />
+Introduction screen: (Cool reference uh?)
+<img width="514" height="537" alt="image" src="https://github.com/user-attachments/assets/d383967e-21ee-429f-aae3-9738ee3fa2ac" />
+
+Screenshots taken during gameplay:
+=
+
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/0df897c2-03c6-48ed-9988-19d1c013d85c" />
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/a20d5ccd-b335-4805-ad46-31973ceeff0b" />
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/6fc04937-aedb-4d44-9617-693d7e30cee9" />
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/98eff6f3-5bd6-488c-b6d1-80a00b82bc5d" />
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/d40fbe78-ac98-4e3f-8bc1-d0c23a1a4a8d" />
+<img width="260" height="215" alt="image" src="https://github.com/user-attachments/assets/d0180f9c-9325-4af4-a985-c01f78622e84" />
 
 
