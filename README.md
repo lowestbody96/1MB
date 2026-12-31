@@ -21,11 +21,35 @@ During development, the AI also provided some code examples, graphical assets an
 
 Controls
 =
-xxx
+To play, you need a keyboard, which will receive the following input:
+During the opening screen:
+ - Esc to close the program
+
+ - H to the instructions menu
+  \ Esc To return
+
+ - Enter to start open the introduction
+ \ Enter to start the game
+  \ W A S D for movement in four directions 
+   - E key to switch weapons when you are on top of one of them
+   - Space bar to use your weapon
+   - Once you die, or win, the game, press the R key to return to room 0 and reset the enemies and items
 
 Optimization
 =
 My main objective was to develop a complete RPG without exceeding 1 MB of storage.
+The game uses:
+
+-Bitmap sprites and fonts.
+-A monochromatic color palette.
+-Tile-based maps.
+-Direct framebuffer manipulation.
+-Procedural room decoration.
+-Reusable rendering functions.
+
+The project contains ten rooms, eighteen entities, four weapons and gameplay progression.
+
+The measured size of the entire project was approximately 133 KB, considerably below the original 1 MB limit.
 
 The Process
 =
@@ -61,5 +85,8 @@ Day 9
 
 Today, the day I am publishing this, is the 10th, the end of development and learning about programint a GUI and optimization in C.
 
+Some screenshots:
+
+In-game screenshots from the 28th
 
 
