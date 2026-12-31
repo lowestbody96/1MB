@@ -350,13 +350,13 @@ void drawnmenu(const uint8_t fonte[36][7][5],
                uint32_t pixels[]){
     fulltela(0x000000, pixels);
     const char *texto[] = {
-    "A 1MB GAME",
+    "A GAME UNDER 1MB",
     "1 MERCENARY",
     "BUSHIDO",
     "PRESS ENTER TO PLAY",
     "H FOR INSTRUCTIONS",
     "ESC TO EXIT",
-    "MADE IN HEAVEN"
+    "MAKE IT COUNT"
 };
 
     drawncentertext(40, fonte, texto[0], pixels, 2);
@@ -463,11 +463,11 @@ void initentidades(struct Entidade ee[]){
     initentidade(ee, 12, 100, 50, 100, 6, 1, 0, 1, 32);
     initentidade(ee, 13, 300, 50, 100, 6, 1, 0, 1, 32);
 
-    initentidade(ee, 14, 100, 100, 150, 4, 2, 1, 1, 32);
+    initentidade(ee, 14, 130, 180, 150, 4, 2, 1, 1, 32);
     initentidade(ee, 15, 300, 100, 150, 4, 2, 1, 1, 32);
 
-    initentidade(ee, 16, 100, 350, 150, 6, 2, 1, 1, 32);
-    initentidade(ee, 17, 350, 350, 150, 6, 2, 1, 1, 32);
+    initentidade(ee, 16, 300, 100, 150, 6, 2, 1, 1, 32);
+    initentidade(ee, 17, 410, 50, 150, 6, 2, 1, 1, 32);
 }
 
 
@@ -664,135 +664,25 @@ void inittilearea(
 
 }
 
-void initdecoracao(uint8_t sala[NUM_SALAS][MAP_HEIGHT][MAP_WIDTH]) {
-
-    inittilearea(sala, 0, 8, 1, 1, 8, 1);
-    inittilearea(sala, 0, 10, 1, 1, 1, 15);
-    inittilearea(sala, 0, 12, 1, 1, 1, 15);
-    inittilearea(sala, 0, 14, 1, 1, 1, 15);
-    inittilearea(sala, 0, 16, 1, 1, 1, 15);
-    inittilearea(sala, 0, 18, 1, 1, 1, 15);
-    inittilearea(sala, 0, 19, 1, 1, 8, 1);
-    inittilearea(sala, 0, 21, 1, 1, 1, 15);
-    inittilearea(sala, 0, 23, 1, 1, 1, 15);
-    inittilearea(sala, 0, 25, 1, 1, 1, 15);
-    inittilearea(sala, 0, 27, 1, 1, 1, 15);
-    inittilearea(sala, 0, 29, 1, 1, 1, 15);
-    inittilearea(sala, 0, 30, 3, 1, 1, 15);
-    inittilearea(sala, 0, 30, 5, 1, 1, 15);
-    inittilearea(sala, 0, 30, 7, 1, 1, 15);
-    inittilearea(sala, 0, 30, 9, 1, 1, 15);
-    inittilearea(sala, 0, 5, 11, 26, 1, 12);
-    inittilearea(sala, 0, 5, 19, 6, 1, 12);
-    inittilearea(sala, 0, 11, 19, 20, 2, 1);
-    inittilearea(sala, 0, 5, 20, 6, 1, 1);
-    inittilearea(sala, 0, 24, 21, 1, 4, 1);
-    inittilearea(sala, 0, 18, 23, 1, 5, 1);
-    inittilearea(sala, 0, 24, 27, 1, 4, 1);
-    inittilearea(sala, 1, 5, 1, 1, 8, 1);
-    inittilearea(sala, 1, 26, 4, 1, 5, 1);
-    inittilearea(sala, 1, 4, 8, 1, 1, 1);
-    inittilearea(sala, 1, 13, 8, 2, 1, 1);
-    inittilearea(sala, 1, 18, 8, 8, 1, 1);
-    inittilearea(sala, 1, 13, 9, 1, 9, 1);
-    inittilearea(sala, 1, 20, 9, 1, 5, 1);
-    inittilearea(sala, 1, 30, 11, 1, 1, 15);
-    inittilearea(sala, 1, 14, 17, 3, 1, 1);
-    inittilearea(sala, 1, 19, 17, 3, 1, 1);
-    inittilearea(sala, 1, 21, 18, 1, 7, 1);
-    inittilearea(sala, 1, 30, 19, 1, 1, 15);
-    inittilearea(sala, 1, 4, 24, 17, 1, 1);
-    inittilearea(sala, 2, 15, 1, 1, 7, 1);
-    inittilearea(sala, 2, 16, 7, 3, 1, 1);
-    inittilearea(sala, 2, 22, 7, 9, 1, 1);
-    inittilearea(sala, 2, 30, 11, 1, 1, 15);
-    inittilearea(sala, 2, 30, 19, 1, 1, 15);
-    inittilearea(sala, 2, 17, 21, 5, 1, 1);
-    inittilearea(sala, 2, 26, 21, 5, 1, 1);
-    inittilearea(sala, 2, 17, 22, 1, 6, 1);
-    inittilearea(sala, 2, 1, 24, 4, 1, 1);
-    inittilearea(sala, 2, 8, 24, 9, 1, 1);
-    inittilearea(sala, 2, 17, 30, 1, 1, 1);
-  inittilearea(sala, 3, 13, 6, 1, 6, 1);
-    inittilearea(sala, 3, 18, 6, 1, 6, 1);
-    inittilearea(sala, 3, 11, 11, 2, 1, 1);
-    inittilearea(sala, 3, 19, 11, 2, 1, 1);
-    inittilearea(sala, 3, 11, 12, 1, 2, 1);
-    inittilearea(sala, 3, 20, 12, 1, 2, 1);
-    inittilearea(sala, 3, 7, 13, 4, 1, 1);
-    inittilearea(sala, 3, 21, 13, 4, 1, 1);
-    inittilearea(sala, 3, 7, 18, 5, 1, 1);
-    inittilearea(sala, 3, 20, 18, 5, 1, 1);
-    inittilearea(sala, 3, 11, 19, 1, 2, 1);
-    inittilearea(sala, 3, 20, 19, 1, 2, 1);
-    inittilearea(sala, 3, 12, 20, 2, 1, 1);
-    inittilearea(sala, 3, 18, 20, 2, 1, 1);
-    inittilearea(sala, 3, 13, 21, 1, 4, 1);
-    inittilearea(sala, 3, 18, 21, 1, 4, 1);
-    inittilearea(sala, 4, 28, 1, 1, 3, 1);
-    inittilearea(sala, 4, 19, 3, 8, 1, 1);
-    inittilearea(sala, 4, 28, 7, 1, 4, 1);
-    inittilearea(sala, 4, 24, 10, 4, 1, 1);
-    inittilearea(sala, 4, 29, 10, 2, 1, 1);
-    inittilearea(sala, 4, 1, 11, 7, 1, 1);
-    inittilearea(sala, 4, 24, 11, 1, 8, 1);
-    inittilearea(sala, 4, 7, 12, 1, 7, 1);
-    inittilearea(sala, 4, 13, 14, 8, 1, 1);
-    inittilearea(sala, 4, 13, 15, 1, 10, 1);
-    inittilearea(sala, 4, 26, 21, 5, 1, 12);
-    inittilearea(sala, 4, 5, 24, 8, 1, 1);
-    inittilearea(sala, 4, 14, 24, 17, 1, 1);
- inittilearea(sala, 4, 5, 27, 1, 4, 1);
-    inittilearea(sala, 5, 11, 1, 1, 12, 1);
-    inittilearea(sala, 5, 22, 1, 4, 4, 1);
-    inittilearea(sala, 5, 1, 7, 8, 1, 1);
-    inittilearea(sala, 5, 7, 11, 1, 9, 1);
-    inittilearea(sala, 5, 24, 11, 7, 1, 12);
-    inittilearea(sala, 5, 14, 14, 7, 1, 1);
-    inittilearea(sala, 5, 14, 15, 1, 7, 1);
-    inittilearea(sala, 5, 20, 15, 1, 12, 1);
-    inittilearea(sala, 5, 1, 19, 6, 1, 1);
-    inittilearea(sala, 5, 24, 19, 7, 1, 12);
-    inittilearea(sala, 5, 1, 23, 10, 8, 1);
-    inittilearea(sala, 5, 26, 23, 5, 8, 1);
-    inittilearea(sala, 5, 14, 24, 1, 7, 1);
-
-    inittilearea(sala, 6, 25, 1, 1, 12, 1);
-    inittilearea(sala, 6, 1, 7, 7, 1, 1);
-    inittilearea(sala, 6, 15, 8, 1, 17, 1);
-    inittilearea(sala, 6, 10, 15, 5, 1, 1);
-    inittilearea(sala, 6, 16, 15, 5, 1, 1);
-    inittilearea(sala, 6, 1, 19, 8, 1, 1);
-    inittilearea(sala, 6, 20, 19, 11, 1, 1);
-    inittilearea(sala, 7, 1, 1, 30, 1, 12);
-    inittilearea(sala, 7, 1, 9, 1, 1, 15);
-
-    inittilearea(sala, 7, 1, 11, 1, 1, 15);
-    inittilearea(sala, 7, 1, 19, 1, 1, 15);
-    inittilearea(sala, 7, 1, 21, 1, 1, 15);
-    inittilearea(sala, 7, 1, 30, 30, 1, 12);
-
-    inittilearea(sala, 8, 1, 1, 11, 1, 12);
-    inittilearea(sala, 8, 19, 1, 12, 1, 12);
-    inittilearea(sala, 8, 3, 2, 1, 1, 15);
-    inittilearea(sala, 8, 5, 2, 1, 1, 15);
-    inittilearea(sala, 8, 7, 2, 1, 1, 15);
-    inittilearea(sala, 8, 9, 2, 1, 1, 15);
-    inittilearea(sala, 8, 11, 2, 1, 1, 15);
-    inittilearea(sala, 8, 20, 2, 1, 1, 15);
-    inittilearea(sala, 8, 22, 2, 1, 1, 15);
-    inittilearea(sala, 8, 24, 2, 1, 1, 15);
-    inittilearea(sala, 8, 26, 2, 1, 1, 15);
-    inittilearea(sala, 8, 28, 2, 1, 1, 15);
-    inittilearea(sala, 9, 1, 1, 1, 30, 12);
-    inittilearea(sala, 9, 3, 1, 1, 30, 12);
-    inittilearea(sala, 9, 5, 1, 1, 30, 12);
-    inittilearea(sala, 9, 25, 1, 1, 30, 12);
-    inittilearea(sala, 9, 28, 1, 1, 30, 12);
-    inittilearea(sala, 9, 30, 1, 1, 30, 12);
+void initdecoracao(uint8_t sala[NUM_SALAS][MAP_HEIGHT][MAP_WIDTH],int z) {
+    for(int i = 0;i < 3;i++){
+        for(int j = 0; j < 3; j++){
+            if(i == 1 && j == 1){
+                continue;
+            }
+            inittilearea(sala,z,8 + i * 7,8 + j * 7,1,1,12);
+        }
+    }
 
 }
-
+void estatuas(uint8_t sala[NUM_SALAS][MAP_HEIGHT][MAP_WIDTH]){
+    for(int i = 0; i < 2;i++){
+        for(int j = 0; j < 6; j++){
+            sala[8][6 + j * 4][3 + i * 25] = 15;
+            sala[9][6 + j * 4][3 + i * 25] = 15;
+        }
+    }
+}
 
 
               //main----------------------------------
@@ -814,7 +704,7 @@ const char text[7][40] = {
 };
 
     struct fenster Janela = {
-        .title = "1Mb",
+        .title = "1MB",
         .width = WIDTH,
         .height = HEIGHT,
         .buf = pixels
@@ -837,6 +727,8 @@ uint8_t papa[64][64] = SPRITE_PAPA;
 static const uint8_t tiles[5][16][16] = {
     TILE_MURO,
     PILAR,
+    {0},
+    {0},
     ESTATUA
 };
 
@@ -864,7 +756,10 @@ int64_t inicioIntro = 0;
 int escAnterior = 0;
 
 initmapa(sala);
-initdecoracao(sala);
+for(int i = 0; i < 8; i++){
+    initdecoracao(sala,i);
+}
+estatuas(sala);
     fenster_open(&Janela);
 
 
